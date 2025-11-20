@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Order Calculation</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="kafomat.js" defer></script>
+</head>
+<body>
+  <div class="content">
+    <h1>Order</h1>
+
+     <!-- Order form, the user selects the drink and additional options -->
+    <form id="orderForm">
+
+       <!-- Dropdown for selecting the main drink -->
+      <label for="drink">Choose a drink:</label><br>
+      <select id="drink" name="drink" required>
+        <option value="">-- Choose --</option>
+        <option value="espresso">Espresso (7 Kč)</option>
+        <option value="cappuccino">Cappuccino (8 Kč)</option>
+        <option value="latte">Latte (9 Kč)</option>
+        <option value="soup">Soup (10 Kč)</option>
+        <option value="tea">Tea (6 Kč)</option>
+      </select><br><br>
+
+      <!-- Radio buttons for selecting the amount of sugar-->
+      <!-- Each sugar level increases the price according to the selected value -->
+      <div id="sugarOptions">
+        <p>Sugar?</p>
+        <input type="radio" name="sugar" value="0" checked> Without sugar (0 Kč)<br>
+        <input type="radio" name="sugar" value="1"> 1x sugar (1 Kč)<br>
+        <input type="radio" name="sugar" value="2"> 2x sugar (2 Kč)<br>
+        <input type="radio" name="sugar" value="3"> 3x sugar (3 Kč)<br>
+        <input type="radio" name="sugar" value="4"> Full sugar (4 Kč)<br>
+      </div>
+
+      <!-- Radio buttons for selecting the amount of salt -->
+      <div id="saltOptions">
+        <p>Salt?</p>
+        <input type="radio" name="salt" value="0" checked> Without salt (0 Kč)<br>
+        <input type="radio" name="salt" value="1"> 1x salt (0,5 Kč)<br>
+        <input type="radio" name="salt" value="2"> 2x salt (1 Kč)<br>
+        <input type="radio" name="salt" value="3"> 3x salt (1,5 Kč)<br>
+        <input type="radio" name="salt" value="4"> Full salt (2 Kč)<br>
+      </div>
+
+      <!-- Checkbox for adding rum, if checked, adds +5 Kč to the final price-->
+      <div id="rumOption">
+        <p>
+          <input type="checkbox" id="rum" name="rum">
+          Add rum (+5 Kč)
+        </p>
+      </div>
+
+      <!-- Submit button that triggers price calculation in JavaScript -->
+      <button type="submit">Calculate</button>
+
+    </form>
+  </div>
+</body>
+</html>

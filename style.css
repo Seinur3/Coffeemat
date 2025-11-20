@@ -1,0 +1,114 @@
+/* General page settings */
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+    background-color: #f0f0f0;/* Light gray background */
+  }
+  
+  /* Main container for the split layout */
+.container {
+    display: flex;
+    height: 100vh; /* Full viewport height */
+  }
+  
+  /* Left menu panel (menu.html inside iframe) */
+  iframe[name="menu"] {
+    width: 25%; /* Takes 25% of the screen width */
+    height: 100%;
+    border: none; /* Removes iframe border */
+  }
+  
+  /* Right content panle (other pages inside iframe) */
+  iframe[name="content"] {
+    width: 75%; /*Takes 75% of the screen width */
+    height: 100%;
+    border: none;
+  }
+ 
+  /* Styling for the coffee image */
+  .coffee-img {
+  display: block;         /* Aloows centering */
+  margin: 20px auto;      /* Centers horizontaly */
+  width: 100%;
+  max-width: 500px;       /* Limits maximum width */
+  border-radius: 20px;    /* Rounded corners */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25); /* Soft shadow */
+  }
+
+  
+  /* Navigation styling inside menu.html */
+  nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #2b3a42; /* Dark blue-gray background */
+    height: 100%;
+  }
+  
+
+/* Navigation links */
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-weight: bold;
+    font-size: 18px;
+    transition: color 0.3s; /* Smooth color change on hover */
+  }
+  /* Hover effect for navigation links */
+  nav a:hover {
+    color: #00bcd4; /* Cyan hover color */
+  }
+  
+  /* Content styling inside content pages */
+  .content {
+    padding: 20px;
+    background-color: white;
+    margin: 20px auto;
+    max-width: 800px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Soft border shadow */
+    border-radius: 8px;
+  }
+  
+  /* Table styling */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  /* Table cells and headers */
+  th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+  }
+  
+  /* Forms styling */
+  form {
+    display: flex;
+    flex-direction: column; /* Stack inputs vertically */
+  }
+  /* Inputs, selects, textareas and buttons */
+  input, select, textarea, button {
+    margin: 10px 0;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px; /* Slight rounding */
+  }
+  /* Submit button styling */
+  button {
+    background-color: #00bcd4; /* Cyan button */
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  /* Hover effect for button */
+  button:hover {
+    background-color: #0097a7;
+  }
+  
